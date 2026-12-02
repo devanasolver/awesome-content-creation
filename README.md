@@ -124,6 +124,7 @@ Send and grow a newsletter.
 Capture ideas and organize projects.
 
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) ![stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=flat&label=%E2%98%85) - Open-source Notion alternative built with Flutter and Rust. _(AGPL-3.0)_
+- [fendouai/ViralForge](https://github.com/fendouai/ViralForge) ![stars](https://img.shields.io/github/stars/fendouai/ViralForge?style=flat&label=%E2%98%85) - Local short-video structure analysis and editable VFML project exports through CLI and MCP. (by the author) _(Apache-2.0)_
 - [makeplane/plane](https://github.com/makeplane/plane) ![stars](https://img.shields.io/github/stars/makeplane/plane?style=flat&label=%E2%98%85) - Open-source project management tool for tasks, cycles and docs. _(AGPL-3.0)_
 - [nextcloud/server](https://github.com/nextcloud/server) ![stars](https://img.shields.io/github/stars/nextcloud/server?style=flat&label=%E2%98%85) - Self-hosted cloud for files, calendar, contacts and docs. _(AGPL-3.0)_
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) ![stars](https://img.shields.io/github/stars/siyuan-note/siyuan?style=flat&label=%E2%98%85) - Privacy-first personal knowledge management system. _(AGPL-3.0)_
