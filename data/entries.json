@@ -486,5 +486,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "molly554/whiteboard-ai-tutor",
+    "category": "design",
+    "description": "Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.",
+    "license": "MIT",
+    "verified": "2026-12-02",
+    "last_commit": "2026-11-30"
   }
 ]
