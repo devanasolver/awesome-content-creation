@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Whiteboard AI Tutor.
+
 ## 2026-10-18
 
 - First version: 61 verified repos in 9 categories.
