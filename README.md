@@ -63,6 +63,7 @@ LLM tools for drafting and research. Always edit the output yourself.
 
 Image editors and generation front ends.
 
+- [AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) ![stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=flat&label=%E2%98%85) - Self-hosted workspace for editing reference images and comparing variants with a metered Ace Data Cloud API key (by the author). _(MIT)_
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ![stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=flat&label=%E2%98%85) - Web interface for Stable Diffusion image generation. _(AGPL-3.0)_
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) ![stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat&label=%E2%98%85) - Node-based interface for image, video and audio generation models. _(GPL-3.0)_
 - [danielgatis/rembg](https://github.com/danielgatis/rembg) ![stars](https://img.shields.io/github/stars/danielgatis/rembg?style=flat&label=%E2%98%85) - Remove image backgrounds with a command-line tool or library. _(MIT)_

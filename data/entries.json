@@ -486,5 +486,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "AceDataCloud/Nexior",
+    "category": "image",
+    "description": "Self-hosted workspace for editing reference images and comparing variants with a metered Ace Data Cloud API key (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-21",
+    "last_commit": "2026-12-21"
   }
 ]
